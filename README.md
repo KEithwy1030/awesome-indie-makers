@@ -4,16 +4,16 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (29)](#ai-tools)
+- [AI Tools (30)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
 - [Design & Media (33)](#design--media)
 - [Developer Tools (63)](#developer-tools)
-- [Education (20)](#education)
+- [Education (21)](#education)
 - [Finance & Business (29)](#finance--business)
-- [Marketing & SEO (45)](#marketing--seo)
-- [Other Software (30)](#other-software)
-- [Productivity (64)](#productivity)
+- [Marketing & SEO (46)](#marketing--seo)
+- [Other Software (32)](#other-software)
+- [Productivity (66)](#productivity)
 - [Writing & Content (19)](#writing--content)
 
 
@@ -25,6 +25,7 @@ A curated directory of software products built and run by independent makers and
 - [Chatbase](https://www.chatbase.co/) - Builds chatbots trained on your own content for websites. ([Read more](/details/chatbase.md)) `Support`
 - [ChatPDF](https://www.chatpdf.com/) - Answers questions about PDF files you upload. ([Read more](/details/chatpdf.md)) `Freemium`
 - [Cleanvoice](https://cleanvoice.ai/) - Removes filler words and mouth sounds from audio recordings. ([Read more](/details/cleanvoice.md)) `Freemium` `Podcasts`
+- [Communicate](https://communicate.so/) - AI support agent that answers customers from your help content, runs only the tasks you allow and hands off to a teammate when a person is needed. ([Read more](/details/communicate.md)) `AI-Powered` `Support` `Web App`
 - [DocsBot](https://docsbot.ai/) - Builds AI chatbots from documentation and knowledge bases. ([Read more](/details/docsbot.md)) `Freemium` `AI-Powered` `Support`
 - [Headshot Pro](https://www.headshotpro.com/) - Creates professional headshots from selfies using AI. ([Read more](/details/headshot-pro.md)) `AI-Powered` `Image Generation`
 - [Interior AI](https://interiorai.com/) - Generates redesigned room images from a photo of an existing room. ([Read more](/details/interior-ai.md)) `Image Generation`
@@ -217,6 +218,7 @@ A curated directory of software products built and run by independent makers and
 - [Readlang](https://readlang.com/) - Language-learning tool that translates words while you read web pages. ([Read more](/details/readlang.md)) `Freemium`
 - [Satori Reader](https://www.satorireader.com/) - Graded Japanese reading material with audio and inline explanations. ([Read more](/details/satori-reader.md)) `Freemium`
 - [SkillXM (练学宝)](https://www.skillxm.cn/) - Chinese web tools for primary-school practice: math worksheets, handwriting copybooks, mental arithmetic, poem dictation and unit tests, with PDF export. ([Read more](/details/skillxm.md)) `Web App` `Freemium`
+- [Starlantern Printables](https://printables.deepfundai.com/) - 101 printable 300 DPI watercolor picture books for ages 3-8 (US Letter and A4) with two free complete sample PDFs, interactive flipbook previews, and one-time bundles. ([Read more](/details/starlantern-printables.md)) `Freemium` `Web App`
 - [Total TypeScript](https://www.totaltypescript.com/) - Training courses and tutorials on TypeScript. ([Read more](/details/total-typescript.md))
 - [WaniKani](https://www.wanikani.com/) - Spaced-repetition service for learning Japanese kanji and vocabulary. ([Read more](/details/wanikani.md))
 
@@ -292,6 +294,7 @@ A curated directory of software products built and run by independent makers and
 - [Sitewalk](https://sitewalkseo.com/) - Technical SEO audits delivered inside ChatGPT. ([Read more](/details/sitewalk.md)) `Freemium` `SEO`
 - [Sleekplan](https://sleekplan.com/) - Collects user feedback and publishes roadmaps and changelogs. ([Read more](/details/sleekplan.md)) `Freemium`
 - [SocialClaw](https://getsocialclaw.com/) - Schedules and publishes posts to many networks through dashboard, API or CLI. ([Read more](/details/socialclaw.md)) `Freemium` `Social Media` `Scheduling`
+- [Sofia](https://www.sofia-post.com/en) - Draft social updates from project photos with AI and schedule them across networks from one calendar. ([Read more](/details/sofia.md)) `Freemium` `AI-Powered` `Social Media`
 - [SpeedCurve](https://www.speedcurve.com/) - Web performance monitoring and Core Web Vitals tracking. ([Read more](/details/speedcurve.md)) `Monitoring`
 - [Testimonial.to](https://testimonial.to/) - Collects video and text testimonials from customers and displays them on a site. ([Read more](/details/testimonial-to.md)) `Freemium`
 - [Tolt](https://tolt.com/) - Affiliate program software for SaaS products that use Stripe or Paddle. ([Read more](/details/tolt.md)) `Freemium`
@@ -313,6 +316,7 @@ A curated directory of software products built and run by independent makers and
 - [Kavita](https://www.kavitareader.com/) - Self-hosted server for reading comics, manga and books. ([Read more](/details/kavita.md)) `Open Source` `Self-Hosted`
 - [KeePassXC](https://keepassxc.org/) - Open-source password manager that stores vaults locally. ([Read more](/details/keepassxc.md))
 - [Listen Notes](https://www.listennotes.com/) - Podcast search engine with an API. ([Read more](/details/listen-notes.md)) `Podcasts`
+- [LoadExport](https://loadexport.com/) - Road freight exchange for Europe, Türkiye, the South Caucasus and Central Asia. A shipper posts a load, compares offers from carriers by price, truck, licence and insurance dates, and follows the trip on a live map. In a trial period: registration by invite code, 0% platform fee. ([Read more](/details/loadexport.md)) `Web App`
 - [Marginalia Search](https://marginalia-search.com/) - Independent search engine that favours small, non-commercial sites. ([Read more](/details/marginalia-search.md)) `Open Source`
 - [Mealie](https://mealie.io/) - Self-hosted recipe manager and meal planner. ([Read more](/details/mealie.md)) `Open Source` `Self-Hosted`
 - [Mira](https://miraforall.com/) - Private migraine and headache tracker for iPhone and iPad. ([Read more](/details/mira.md))
@@ -332,12 +336,14 @@ A curated directory of software products built and run by independent makers and
 - [Syncthing](https://syncthing.net/) - Open-source continuous file synchronisation between your own devices. ([Read more](/details/syncthing.md)) `Open Source`
 - [Tandoor Recipes](https://tandoor.dev/) - Self-hosted recipe manager with meal plans and shopping lists. ([Read more](/details/tandoor-recipes.md)) `Open Source` `Self-Hosted`
 - [Transistor](https://transistor.fm/) - Podcast hosting platform for publishers and businesses. ([Read more](/details/transistor.md)) `Podcasts`
+- [VixBid](https://vixbid.com/en/) - Request-for-quote marketplace for services and B2B supply. A customer describes a job once and up to three companies whose documents were checked open the request and send quotes, compared side by side. Free for customers; first market is Baku. ([Read more](/details/vixbid.md)) `Web App`
 
 ## Productivity
 
 - [Alfred](https://www.alfredapp.com/) - Mac launcher and automation app with workflows, clipboard history and snippets. ([Read more](/details/alfred.md)) `Mac App`
 - [Basin](https://usebasin.com/) - Form endpoint service with spam filtering for static sites. ([Read more](/details/basin.md)) `Freemium` `API` `Forms`
 - [Bear](https://bear.app/) - Markdown-capable note-taking app for Apple devices. ([Read more](/details/bear.md)) `Apple Devices`
+- [BeautyBooks](https://beautybooks.net/en/) - Online booking for beauty salons, barbershops and independent specialists. Clients see services, prices and free times and book in about a minute; the salon manages bookings, staff, services and client messages in one panel. No monthly fee. ([Read more](/details/beautybooks.md)) `Web App` `Scheduling`
 - [BetterTouchTool](https://folivora.ai/) - Mac tool for customising trackpad gestures, keyboard shortcuts and window snapping. ([Read more](/details/bettertouchtool.md)) `Mac App`
 - [CleanShot X](https://cleanshot.com/) - Mac app for capturing screenshots and screen recordings with annotation tools. ([Read more](/details/cleanshot-x.md)) `Screenshots` `Mac App`
 - [Cold Turkey](https://getcoldturkey.com/) - Blocks distracting sites and apps on a schedule on Windows and Mac. ([Read more](/details/cold-turkey.md))
@@ -387,6 +393,7 @@ A curated directory of software products built and run by independent makers and
 - [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
 - [Sidefill Clear](https://apps.apple.com/app/id6848483855) - iPhone Safari extension that blocks ad scripts, ad images, and trackers locally using bundled EasyList and EasyPrivacy rules, without user accounts or analytics SDKs. ([Read more](/details/sidefill-clear.md)) `Apple Devices` `Privacy`
 - [Soulver](https://soulver.app/) - Notepad-style calculator that understands text and numbers together. ([Read more](/details/soulver.md)) `Mac App`
+- [SteelFlow](https://ultratechai.net/steelflow/) - Checks IFC exports of steel structure models (tested with Tekla Structures exports) and returns a QA report of model errors that affect quantities, an RFQ-ready material take-off in Excel and a cutting and nesting plan. First check free for one model up to 200 t per company. For business customers. ([Read more](/details/steelflow.md)) `Web App`
 - [Super Productivity](https://super-productivity.com/) - Open-source to-do app with time tracking and issue tracker integrations. ([Read more](/details/super-productivity.md)) `Open Source` `Freemium`
 - [Tally](https://tally.so/) - Form builder that works like a document and has a free plan. ([Read more](/details/tally.md)) `Freemium` `Forms`
 - [TextSniper](https://textsniper.app/) - Mac app that copies text from images, videos and PDFs on screen. ([Read more](/details/textsniper.md)) `Mac App`
