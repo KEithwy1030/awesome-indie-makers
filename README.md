@@ -4,17 +4,17 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (30)](#ai-tools)
+- [AI Tools (31)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
 - [Design & Media (33)](#design--media)
 - [Developer Tools (63)](#developer-tools)
 - [Education (21)](#education)
-- [Finance & Business (29)](#finance--business)
+- [Finance & Business (31)](#finance--business)
 - [Marketing & SEO (46)](#marketing--seo)
-- [Other Software (32)](#other-software)
-- [Productivity (66)](#productivity)
-- [Writing & Content (19)](#writing--content)
+- [Other Software (33)](#other-software)
+- [Productivity (69)](#productivity)
+- [Writing & Content (20)](#writing--content)
 
 
 ## AI Tools
@@ -40,6 +40,7 @@ A curated directory of software products built and run by independent makers and
 - [Photo AI](https://photoai.com/) - Generates photos of a person from a trained AI model of their face. ([Read more](/details/photo-ai.md)) `AI-Powered` `Image Generation`
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated interviews with follow-up questions. ([Read more](/details/questionpunk.md)) `Freemium` `AI-Powered`
 - [Rytr](https://rytr.me/) - AI relationship manager for professionals that gathers client context from email, chat, calendars and meeting notes into briefs, prepares meetings and drafts follow-ups. ([Read more](/details/rytr.md)) `Freemium` `AI-Powered`
+- [Saavos](https://saavos.com/) - Website chatbot that answers visitors from your own pages, scrolls them to the matching section and logs each question. ([Read more](/details/saavos.md)) `Freemium` `AI-Powered` `Support` `Web App`
 - [SiteGPT](https://sitegpt.ai/) - Customer support chatbot trained on a website's content. ([Read more](/details/sitegpt.md)) `Freemium` `Support`
 - [Superwhisper](https://superwhisper.com/) - Mac dictation app that transcribes speech with on-device or cloud models. ([Read more](/details/superwhisper.md)) `Freemium` `Mac App`
 - [Tactiq](https://tactiq.io/) - Transcribes online meetings in the browser and summarises them. ([Read more](/details/tactiq.md)) `Freemium`
@@ -250,7 +251,9 @@ A curated directory of software products built and run by independent makers and
 - [Plutio](https://www.plutio.com/) - All-in-one tool for freelancers covering projects, invoices and proposals. ([Read more](/details/plutio.md)) `Freemium`
 - [Portfolio Performance](https://www.portfolio-performance.info/) - Open-source tool for calculating the performance of an investment portfolio. ([Read more](/details/portfolio-performance.md))
 - [QuickSinq](https://quicksinq.com/) - Brings PayPal Business activity into Wave Accounting. Transactions wait for review before they are posted, and PayPal fees are recorded separately from sales. ([Read more](/details/quicksinq.md)) `Web App`
+- [RFP IQ](https://rfpiq.ai/) - RFP compliance matrix for E-Rate vendors, with a free Excel checklist. ([Read more](/details/rfpiq-ai.md)) `Web App` `Freemium`
 - [Tapetide](https://tapetide.com/) - Stock research for Indian markets with a screener, financials and an assistant. ([Read more](/details/tapetide.md)) `Freemium`
+- [Thimble](https://thimbleapps.com/) - Small Shopify apps with flat prices and a free plan on each. Thimble Store Locator is live on the Shopify App Store. ([Read more](/details/thimble.md)) `Freemium` `Web App`
 - [Tiller](https://tiller.com/) - Feeds bank transactions into Google Sheets or Excel templates for budgeting. ([Read more](/details/tiller.md))
 - [Wealthfolio](https://wealthfolio.app/) - Private, open-source desktop app for tracking investment portfolios. ([Read more](/details/wealthfolio.md)) `Open Source`
 
@@ -321,6 +324,7 @@ A curated directory of software products built and run by independent makers and
 - [Mealie](https://mealie.io/) - Self-hosted recipe manager and meal planner. ([Read more](/details/mealie.md)) `Open Source` `Self-Hosted`
 - [Mira](https://miraforall.com/) - Private migraine and headache tracker for iPhone and iPad. ([Read more](/details/mira.md))
 - [Navidrome](https://www.navidrome.org/) - Self-hosted music streaming server compatible with Subsonic clients. ([Read more](/details/navidrome.md)) `Open Source` `Self-Hosted`
+- [Newtkit](https://newtkit.com/) - 454 free online tools for text, math, images, audio, device tests and developers, with no sign-up. ([Read more](/details/newtkit.md)) `Web App` `Privacy`
 - [Nomads](https://nomads.com/) - Community and city database for remote workers who travel. ([Read more](/details/nomads.md))
 - [Overcast](https://overcast.fm/) - Podcast player for iPhone with audio effects like Smart Speed. ([Read more](/details/overcast.md)) `Podcasts`
 - [Paprika](https://www.paprikaapp.com/) - Recipe manager with a built-in browser, meal planner and grocery lists. ([Read more](/details/paprika.md))
@@ -347,6 +351,7 @@ A curated directory of software products built and run by independent makers and
 - [BetterTouchTool](https://folivora.ai/) - Mac tool for customising trackpad gestures, keyboard shortcuts and window snapping. ([Read more](/details/bettertouchtool.md)) `Mac App`
 - [CleanShot X](https://cleanshot.com/) - Mac app for capturing screenshots and screen recordings with annotation tools. ([Read more](/details/cleanshot-x.md)) `Screenshots` `Mac App`
 - [Cold Turkey](https://getcoldturkey.com/) - Blocks distracting sites and apps on a schedule on Windows and Mac. ([Read more](/details/cold-turkey.md))
+- [DailyVox](https://getdailyvox.com/) - Free voice journal for iPhone and Android. You talk, the phone transcribes it. No account, no server, and you can seal entries until next year. ([Read more](/details/dailyvox.md)) `Privacy` `Apple Devices`
 - [Drafts](https://getdrafts.com/) - Quick-capture text app for Apple devices with actions that send text elsewhere. ([Read more](/details/drafts.md)) `Apple Devices`
 - [Espanso](https://espanso.org/) - Cross-platform text expander written in Rust. ([Read more](/details/espanso.md)) `Open Source`
 - [Fantastical](https://flexibits.com/fantastical) - Calendar app for Apple devices with natural-language event entry. ([Read more](/details/fantastical.md)) `Apple Devices`
@@ -388,8 +393,10 @@ A curated directory of software products built and run by independent makers and
 - [Rectangle](https://rectangleapp.com/) - Mac window manager that moves and resizes windows with keyboard shortcuts. ([Read more](/details/rectangle.md)) `Open Source` `Mac App`
 - [Remember The Milk](https://www.rememberthemilk.com/) - Task management and reminder service available on the web and mobile. ([Read more](/details/remember-the-milk.md))
 - [ReMynd](https://remyndai.com/) - Desktop app for Mac and Windows that records the screen and calls, makes them searchable with the index kept on the computer by default, and gives AI agents such as Claude Code and Codex a memory of the user's work through a local MCP server and CLI. ([Read more](/details/remynd.md)) `Desktop App` `Freemium` `AI-Powered`
+- [Sarge](https://sargealarm.com/) - iPhone alarm that keeps ringing until you finish a task you picked: push-ups or squats counted by the camera, a plank, steps, math or flashcards. ([Read more](/details/sarge.md)) `Apple Devices` `Privacy`
 - [SavvyCal](https://savvycal.com/) - Meeting scheduling tool that overlays the invitee's calendar on yours. ([Read more](/details/savvycal.md)) `Freemium` `Scheduling`
 - [Scribbble](https://www.scribbble.app/) - Screen annotation app for presenters and educators. ([Read more](/details/scribbble.md)) `Mac App`
+- [Sidebar Kit](https://sidebarkit.com/) - Small Google Workspace add-ons for Sheets, Docs, Slides, Forms and Gmail, each doing one job from the sidebar. ([Read more](/details/sidebar-kit.md)) `Freemium` `Web App`
 - [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
 - [Sidefill Clear](https://apps.apple.com/app/id6848483855) - iPhone Safari extension that blocks ad scripts, ad images, and trackers locally using bundled EasyList and EasyPrivacy rules, without user accounts or analytics SDKs. ([Read more](/details/sidefill-clear.md)) `Apple Devices` `Privacy`
 - [Soulver](https://soulver.app/) - Notepad-style calculator that understands text and numbers together. ([Read more](/details/soulver.md)) `Mac App`
@@ -417,6 +424,7 @@ A curated directory of software products built and run by independent makers and
 - [iA Writer](https://ia.net/writer) - Focused writing app for Markdown text on several platforms. ([Read more](/details/ia-writer.md))
 - [Journey](https://journey.cloud/) - Journaling app available on web and mobile. ([Read more](/details/journey.md))
 - [JustBlogged](https://justblogged.com/) - Hosted blogging platform with a free plan. ([Read more](/details/justblogged.md)) `Freemium` `Blogging`
+- [KDPbook.si](https://kdpbook.si/) - Coloring book maker and book creator for Amazon KDP, with free marked PDF proofs. ([Read more](/details/kdpbook-si.md)) `Web App` `Freemium`
 - [LanguageTool](https://languagetool.org/) - Grammar and style checker supporting many languages, with an open-source core. ([Read more](/details/languagetool.md)) `Freemium`
 - [Micro.blog](https://micro.blog/) - Blogging and social timeline platform where posts can be hosted on your own domain. ([Read more](/details/micro-blog.md)) `Blogging`
 - [pico.sh](https://pico.sh/) - Small hosted services for publishing blogs, pastes and sites over SSH. ([Read more](/details/pico-sh.md)) `Open Source`
