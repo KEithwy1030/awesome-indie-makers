@@ -4,7 +4,7 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (31)](#ai-tools)
+- [AI Tools (32)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
 - [Design & Media (33)](#design--media)
@@ -19,6 +19,7 @@ A curated directory of software products built and run by independent makers and
 
 ## AI Tools
 
+- [58q8](https://www.58q8.com/) - Free website directory in Chinese that lists AI tools, developer, design and office resources, with 24 scene packs that group sites by task. ([Read more](/details/58q8.md)) `Web App`
 - [ActNow](https://actnow.dev/) - Native Mac apps for mail, meeting notes, voice input, text to speech and colour picking, with the AI models running on the Mac; two of them are free and open source, the rest are bought once. ([Read more](/details/actnow.md)) `Mac App` `AI-Powered` `Privacy` `Open Source`
 - [Aider](https://aider.chat/) - Terminal-based AI pair-programming tool that edits code in a local git repository. ([Read more](/details/aider.md)) `Open Source` `AI-Powered`
 - [Brandmark](https://brandmark.io/) - AI logo maker that generates brand marks from keywords. ([Read more](/details/brandmark.md)) `AI-Powered`
