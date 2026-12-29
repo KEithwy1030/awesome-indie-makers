@@ -12,7 +12,7 @@ A curated directory of software products built and run by independent makers and
 - [Education (21)](#education)
 - [Finance & Business (31)](#finance--business)
 - [Marketing & SEO (46)](#marketing--seo)
-- [Other Software (33)](#other-software)
+- [Other Software (34)](#other-software)
 - [Productivity (69)](#productivity)
 - [Writing & Content (20)](#writing--content)
 
@@ -316,6 +316,7 @@ A curated directory of software products built and run by independent makers and
 - [Carrd](https://carrd.com/) - Builder for simple one-page sites with a free tier. ([Read more](/details/carrd.md))
 - [ComplyOnSite](https://complyonsite.com/) - Health, safety and environmental compliance software for UK construction contractors. ([Read more](/details/complyonsite.md)) `Freemium`
 - [Cryptomator](https://cryptomator.org/) - Open-source client-side encryption for files stored in cloud services. ([Read more](/details/cryptomator.md)) `Open Source` `Freemium`
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) - Free gravel calculator for driveways, patios and paths: tons, cubic yards and bags from area and depth, no signup. ([Read more](/details/gravel-calculator.md)) `Web App`
 - [Hevy](https://www.hevyapp.com/) - Workout logging app with routines and social sharing. ([Read more](/details/hevy.md))
 - [Kavita](https://www.kavitareader.com/) - Self-hosted server for reading comics, manga and books. ([Read more](/details/kavita.md)) `Open Source` `Self-Hosted`
 - [KeePassXC](https://keepassxc.org/) - Open-source password manager that stores vaults locally. ([Read more](/details/keepassxc.md))
