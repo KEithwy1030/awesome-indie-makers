@@ -253,6 +253,7 @@ A curated directory of software products built and run by independent makers and
 - [Portfolio Performance](https://www.portfolio-performance.info/) - Open-source tool for calculating the performance of an investment portfolio. ([Read more](/details/portfolio-performance.md))
 - [QuickSinq](https://quicksinq.com/) - Brings PayPal Business activity into Wave Accounting. Transactions wait for review before they are posted, and PayPal fees are recorded separately from sales. ([Read more](/details/quicksinq.md)) `Web App`
 - [RFP IQ](https://rfpiq.ai/) - RFP compliance matrix for E-Rate vendors, with a free Excel checklist. ([Read more](/details/rfpiq-ai.md)) `Web App` `Freemium`
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - Free calculator for what Stripe keeps and what you receive on any charge at US standard rates, plus reverse pricing to net an exact amount. ([Read more](/details/stripe-fee-calculator.md)) `Web App`
 - [Tapetide](https://tapetide.com/) - Stock research for Indian markets with a screener, financials and an assistant. ([Read more](/details/tapetide.md)) `Freemium`
 - [Thimble](https://thimbleapps.com/) - Small Shopify apps with flat prices and a free plan on each. Thimble Store Locator is live on the Shopify App Store. ([Read more](/details/thimble.md)) `Freemium` `Web App`
 - [Tiller](https://tiller.com/) - Feeds bank transactions into Google Sheets or Excel templates for budgeting. ([Read more](/details/tiller.md))
